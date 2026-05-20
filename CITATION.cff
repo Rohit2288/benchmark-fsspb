@@ -8,6 +8,14 @@ authors:
 type: software
 license: MIT
 repository-code: "https://github.com/Rohit2288/benchmark-fsspb"
+doi: "10.5281/zenodo.20312050"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20312050"
+    description: "Concept DOI — always resolves to the latest version"
+  - type: doi
+    value: "10.5281/zenodo.20312051"
+    description: "Version DOI — v1.0.0-preprint"
 abstract: >
   This repository contains FH-GA (a fuzzy-hybrid memetic genetic algorithm
   for the Fuzzy Subset Sum Problem) in two operating configurations,

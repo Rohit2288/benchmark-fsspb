@@ -156,6 +156,11 @@ Each instance carries machine-readable metadata under
 
 ## Citation
 
+If you use this software or benchmark, please cite both the paper and the
+archived artifact.
+
+**Paper:**
+
 ```bibtex
 @article{sharma2026fhga,
   author  = {Sharma, Rohit},
@@ -166,9 +171,24 @@ Each instance carries machine-readable metadata under
 }
 ```
 
-A machine-readable citation is provided in `CITATION.cff`. Once the paper
-is accepted, this README and `CITATION.cff` will be updated with DOI and
-publication information, and a versioned release tag will be created.
+**Artifact (this repository, archived on Zenodo):**
+
+```bibtex
+@software{sharma2026fhga_artifact,
+  author    = {Sharma, Rohit},
+  title     = {benchmark-fsspb: FH-GA and a discriminating benchmark
+               suite for the Fuzzy Subset Sum Problem},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.20312050},
+  url       = {https://doi.org/10.5281/zenodo.20312050}
+}
+```
+
+The DOI `10.5281/zenodo.20312050` is the *concept DOI* — it always
+resolves to the latest archived version. A machine-readable citation is
+provided in `CITATION.cff`. When the paper is accepted, this README and
+`CITATION.cff` will be updated with the publication DOI.
 
 ## Integrity and reproducibility notes
 
