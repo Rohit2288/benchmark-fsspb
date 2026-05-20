@@ -1,0 +1,5 @@
+distribution,k,matches,match_rate,mean_true_optimum
+bimodal,96,96,1.0,0.6687370875134269
+geometric,96,96,1.0,0.7599998994377855
+heavy_tail,96,96,1.0,0.7501027594807925
+uniform,96,96,1.0,0.8086826001241804

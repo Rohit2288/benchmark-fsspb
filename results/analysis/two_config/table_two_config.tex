@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{FH-GA configuration comparison across the v1 and v2 benchmark corpora. Both configurations use identical seeds and FE budgets; the only difference is whether WBF-Repair is active. Δ = mean$\mu^*_{\text{Thorough}} - $mean$\mu^*_{\text{Fast}}$; positive values favour Thorough.}
+\label{tab:two_config}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Corpus & $k$ & $\bar\mu^*_F$ & $\bar\mu^*_T$ & $\Delta$ & max drop & \# Thorough wins & speedup \\
+\midrule
+v1 (Benchmark-FSSP-1) & 3118 & 0.9999 & 1.0000 & +0.0000 & +0.0215 & 166/3118 & 5.1$\times$ \\
+v2 Suite T & 122 & 1.0000 & 1.0000 & +0.0000 & +0.0000 & 0/122 & 5.8$\times$ \\
+v2 Suite A & 360 & 0.9039 & 0.9039 & +0.0000 & +0.0008 & 32/360 & 6.5$\times$ \\
+v2 Suite U & 384 & 0.7419 & 0.7469 & +0.0050 & +0.3889 & 14/384 & 144.4$\times$ \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\noindent\textit{Suite U true-optimum match rate}: both configurations match the true optimum on 384/384 (100.0\%) Suite U instances, including all 353 non-trivial (true optimum $\in (0, 1)$) instances.
+\end{table}

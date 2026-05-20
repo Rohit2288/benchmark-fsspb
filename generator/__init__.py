@@ -1,0 +1,1 @@
+"""benchmark-fsspb generator package."""

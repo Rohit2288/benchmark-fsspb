@@ -1,0 +1,36 @@
+======================================================================
+SUITE T — Tight-spread (delta in {0.0001, 0.0005} at n in {500, 1000})
+======================================================================
+Total instances: 122
+
+HEADLINE
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.0552        0.0000      0.0000      1.0000   122
+  RandSearch          0.9861        1.0000      0.7500      1.0000   122
+  VanillaGA           0.9803        0.9940      0.7500      1.0000   122
+  α-FPTAS             0.9907        1.0000      0.6406      1.0000   122
+  FH-GA               1.0000        1.0000      1.0000      1.0000   122
+
+PER-ALGORITHM 'PERFECT' COUNT (μ* >= 0.9999)
+  Algorithm       #perfect  /total       %
+  ----------------------------------------
+  Greedy                 2    /122    1.6
+  RandSearch            71    /122   58.2
+  VanillaGA             58    /122   47.5
+  α-FPTAS               98    /122   80.3
+  FH-GA                122    /122  100.0
+
+BY DISTRIBUTION (FH-GA mean μ*)
+  bimodal         mean=1.0000  min=1.0000  n=27
+  geometric       mean=1.0000  min=1.0000  n=43
+  heavy_tail      mean=1.0000  min=1.0000  n=25
+  uniform         mean=1.0000  min=1.0000  n=27
+
+BY n (FH-GA vs best baseline)
+  n= 500  k= 60  FH-GA=1.0000  VGA=0.9802  RS=0.9838  α-FPTAS=0.9852
+  n=1000  k= 62  FH-GA=1.0000  VGA=0.9805  RS=0.9884  α-FPTAS=0.9960
+
+BY spread_ratio Δ (FH-GA mean μ* vs best baseline mean μ*)
+  Δ=0.0001  k= 34  FH-GA=1.0000  VGA=0.9591  RS=0.9712  α-FPTAS=0.9876
+  Δ=0.0005  k= 88  FH-GA=1.0000  VGA=0.9885  RS=0.9919  α-FPTAS=0.9918

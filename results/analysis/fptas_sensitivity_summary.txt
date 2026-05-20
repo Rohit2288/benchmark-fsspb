@@ -1,0 +1,32 @@
+======================================================================
+α-Cut FPTAS sensitivity to ε — Summary
+======================================================================
+
+Total runs: 520
+  Unique instances: 130
+  ε values tested:  [0.005, 0.01, 0.02, 0.05]
+
+--- α-Cut FPTAS by ε ---
+       eps    runs    mean μ*   median μ*     min μ*   mean time (s)
+     0.005     130   0.999312    1.000000   0.980469          0.0049
+     0.010     130   0.997754    1.000000   0.953125          0.0036
+     0.020     130   0.995571    1.000000   0.890625          0.0020
+     0.050     130   0.985066    1.000000   0.843750          0.0007
+
+--- α-Cut FPTAS on hard_ssp by ε ---
+       eps    runs    mean μ*     min μ*
+     0.005      10   0.997956   0.988281
+     0.010      10   0.996000   0.983433
+     0.020      10   0.992188   0.968750
+     0.050      10   0.957988   0.843750
+
+======================================================================
+READY-TO-PASTE PARAGRAPH FOR PAPER (Section 5.2, new subsection)
+======================================================================
+
+α-Cut FPTAS sensitivity to ε. We swept the approximation factor ε
+over {0.005, 0.01, 0.02, 0.05} on a stratified sample of 130 instances (130 runs per ε).
+Mean μ* varies from 0.9993 (ε = 0.005) to 0.9851 (ε = 0.05).
+The value used in the head-to-head comparison (ε = 0.02, μ = 0.9956) lies between these extremes; the qualitative
+ranking — FH-GA reaches mean μ* = 1.0000 and outperforms α-Cut
+FPTAS at every ε — is robust to this choice.

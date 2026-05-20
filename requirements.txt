@@ -1,0 +1,5 @@
+# Core dependencies
+# All algorithms (FH-GA, baselines) use only Python standard library.
+# numpy is required for the v2 generator (RNG via numpy.random.PCG64).
+
+numpy>=1.24

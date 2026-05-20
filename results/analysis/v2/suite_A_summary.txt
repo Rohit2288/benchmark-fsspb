@@ -1,0 +1,66 @@
+======================================================================
+SUITE A — Adversarial distributions
+       (near_equal, avis_lai, density_doubled_hard_ssp)
+======================================================================
+Total instances: 360
+
+HEADLINE
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.3447        0.2470      0.0000      0.9913   360
+  RandSearch          0.8744        0.9505      0.0017      1.0000   360
+  VanillaGA           0.8830        0.9608      0.0017      1.0000   360
+  α-FPTAS             0.8809        0.9844      0.0000      1.0000   360
+  FH-GA               0.9039        0.9997      0.0018      1.0000   360
+
+BY DISTRIBUTION
+----------------------------------------------------------------------
+
+[Distribution: avis_lai]  k=144
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.3774        0.2647      0.0018      0.9913   144
+  RandSearch          0.7768        0.8643      0.0017      0.9951   144
+  VanillaGA           0.7768        0.8643      0.0017      0.9951   144
+  α-FPTAS             0.7747        0.8955      0.0000      1.0000   144
+  FH-GA               0.7768        0.8643      0.0018      0.9951   144
+
+[Distribution: density_doubled_hard_ssp]  k=72
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.3631        0.2806      0.0000      0.9878    72
+  RandSearch          0.9985        0.9993      0.9888      0.9999    72
+  VanillaGA           0.9983        0.9996      0.9866      0.9999    72
+  α-FPTAS             0.9973        1.0000      0.9844      1.0000    72
+  FH-GA               0.9999        1.0000      0.9994      1.0000    72
+
+[Distribution: near_equal]  k=144
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.3027        0.2054      0.0000      0.9893   144
+  RandSearch          0.9099        0.9454      0.4071      1.0000   144
+  VanillaGA           0.9316        0.9719      0.5267      1.0000   144
+  α-FPTAS             0.9289        1.0000      0.0000      1.0000   144
+  FH-GA               0.9830        1.0000      0.6459      1.0000   144
+
+
+BY DISTRIBUTION × n  (FH-GA mean μ* vs best baseline mean μ*)
+----------------------------------------------------------------------
+  avis_lai                  n=  50  k= 36  FH-GA=0.6864  VGA=0.6864  RS=0.6864  α-FPTAS=0.7387  Greedy=0.5797
+  avis_lai                  n= 100  k= 36  FH-GA=0.7324  VGA=0.7324  RS=0.7324  α-FPTAS=0.6772  Greedy=0.4319
+  avis_lai                  n= 200  k= 36  FH-GA=0.7857  VGA=0.7856  RS=0.7856  α-FPTAS=0.7892  Greedy=0.2967
+  avis_lai                  n= 500  k= 36  FH-GA=0.9028  VGA=0.9028  RS=0.9028  α-FPTAS=0.8938  Greedy=0.2012
+  density_doubled_hard_ssp  n=  50  k= 36  FH-GA=0.9999  VGA=0.9978  RS=0.9983  α-FPTAS=0.9970  Greedy=0.3721
+  density_doubled_hard_ssp  n= 100  k= 36  FH-GA=1.0000  VGA=0.9988  RS=0.9987  α-FPTAS=0.9976  Greedy=0.3541
+  near_equal                n=  50  k= 36  FH-GA=0.9519  VGA=0.9346  RS=0.8835  α-FPTAS=0.7930  Greedy=0.4492
+  near_equal                n= 100  k= 36  FH-GA=0.9806  VGA=0.9364  RS=0.9111  α-FPTAS=0.9310  Greedy=0.2727
+  near_equal                n= 200  k= 36  FH-GA=0.9997  VGA=0.9015  RS=0.8932  α-FPTAS=0.9963  Greedy=0.2873
+  near_equal                n= 500  k= 36  FH-GA=1.0000  VGA=0.9539  RS=0.9518  α-FPTAS=0.9951  Greedy=0.2018
+
+
+PAIRWISE FH-GA WIN-RATE vs BASELINES  (FH-GA strictly higher μ*)
+----------------------------------------------------------------------
+  FH-GA vs Greedy       wins= 321  ties=  39  losses=   0  win-rate=89.2%  non-loss-rate=100.0%
+  FH-GA vs RandSearch   wins= 340  ties=  18  losses=   2  win-rate=94.4%  non-loss-rate=99.4%
+  FH-GA vs VanillaGA    wins= 321  ties=  37  losses=   2  win-rate=89.2%  non-loss-rate=99.4%
+  FH-GA vs α-FPTAS      wins= 140  ties=  70  losses= 150  win-rate=38.9%  non-loss-rate=58.3%

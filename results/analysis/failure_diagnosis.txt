@@ -1,0 +1,36 @@
+==============================================================================
+FAILURE-CASE DIAGNOSIS — EXHAUSTIVE ENUMERATION
+==============================================================================
+
+--- fsspb-uniform-n20-d10-r2-s08 (n=20, dist=uniform, spread=0.1, asym=0.5) ---
+    T = (898, 929, 991)
+    items: min=56, max=972, sum=9711, n_items=20
+    T_M reachable by some subset? False  (0.000s)
+    True optimum: mu* = 0.983871 at sum=930  (2 subsets achieve this)
+    (enumerated 1048576 subsets in 2.04s)
+    seed=1: FH-GA mu=0.951613  vs true=0.983871  delta=+0.032258  → GENUINE GAP
+    seed=0: FH-GA mu=0.983871  vs true=0.983871  delta=-0.000000  → MATCH
+    seed=2: FH-GA mu=0.983871  vs true=0.983871  delta=-0.000000  → MATCH
+
+--- fsspb-hard_ssp-n20-d01-r2-s06 (n=20, dist=hard_ssp, spread=0.01, asym=0.5) ---
+    T = (25947319, 26034099, 26207660)
+    items: min=637612, max=15631601, sum=148438932, n_items=20
+    T_M reachable by some subset? False  (0.154s)
+    True optimum: mu* = 0.996992 at sum=26033838  (1 subsets achieve this)
+    (enumerated 1048576 subsets in 1.79s)
+    seed=1: FH-GA mu=0.987745  vs true=0.996992  delta=+0.009247  → GENUINE GAP
+
+==============================================================================
+VERDICT SUMMARY
+==============================================================================
+  GENUINE GAP     2 runs
+  MATCH           2 runs
+
+==============================================================================
+HEADLINE FINDING (for the paper)
+==============================================================================
+
+Of 4 'failure' runs (FH-GA mu < 0.99):
+  2 runs: FH-GA matches the true optimum (instance has mu* < 1)
+  0 runs: FH-GA within 1e-4 of true optimum
+  2 runs: FH-GA shows genuine sub-optimal performance

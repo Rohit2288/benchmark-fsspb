@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs (we run a lot of overnight experiments)
+*.log
+no_wbf_overnight.log
+v2_*.log
+
+# Backup files
+*.bak
+*.bak2
+*.backup
+*.orig
+
+# Notebooks (optional — uncomment if you don't want them in the repo)
+# *.ipynb
+.ipynb_checkpoints/
+
+# Tier 3 release: BOTH instance corpora are shipped
+# (instances_out/ = Benchmark-FSSP-1, instances_out_v2/ = Benchmark-FSSP-2)
+# Nothing to exclude here.
+
+# Local-only experimental scratch
+scratch/
+tmp/

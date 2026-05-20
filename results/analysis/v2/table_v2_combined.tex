@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Algorithm performance on the three Benchmark-FSSP-2 sub-suites. Values are mean $\mu^*$ across all instances in each sub-suite (3 seeds, FE budget $5{,}000 \cdot \log_{10} n$).}
+\label{tab:v2_results}
+\begin{tabular}{lrrrrrr}
+\toprule
+Sub-suite & $k$ & Greedy & RandS & VGA & $\alpha$-FPTAS & \textbf{FH-GA} \\
+\midrule
+T: Tight-spread & 122 & 0.0552 & 0.9861 & 0.9803 & 0.9907 & \textbf{1.0000} \\
+A: Adversarial dist. & 360 & 0.3447 & 0.8744 & 0.8830 & 0.8809 & \textbf{0.9039} \\
+U: Unreachable $T_M$ & 384 & 0.0343 & 0.6785 & 0.6660 & 0.7290 & \textbf{0.7469} \\
+\midrule
+\multicolumn{7}{l}{\textit{min $\mu^*$ across all instances in the sub-suite}} \\
+\quad T: Tight-spread & & 0.0000 & 0.7500 & 0.7500 & 0.6406 & \textbf{1.0000} \\
+\quad A: Adversarial dist. & & 0.0000 & 0.0017 & 0.0017 & 0.0000 & \textbf{0.0018} \\
+\quad U: Unreachable $T_M$ & & 0.0000 & 0.0000 & 0.0000 & 0.0000 & \textbf{0.0000} \\
+\bottomrule
+\end{tabular}
+\end{table}

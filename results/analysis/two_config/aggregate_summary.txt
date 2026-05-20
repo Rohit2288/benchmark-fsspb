@@ -1,0 +1,69 @@
+======================================================================
+FH-GA CONFIGURATION COMPARISON: Thorough (with WBF) vs Fast (without)
+======================================================================
+
+v1 (Benchmark-FSSP-1, 3,118 instances)
+  paired instances:                   3118
+  mean μ* (Thorough):                 0.999978
+  mean μ* (Fast):                     0.999937
+  mean Δ (Thorough − Fast):           +0.000041
+  max single drop (Thorough wins):    +0.0215
+  Thorough strictly better on:         166/3118
+  Fast strictly better on:               4/3118
+  identical:                          2948/3118
+  mean runtime (Thorough):            0.7205 s
+  mean runtime (Fast):                0.1414 s
+  mean speedup (Thorough/Fast):       5.09x
+  median speedup:                     10.17x
+
+v2 Suite T (tight-spread, 122 instances)
+  paired instances:                   122
+  mean μ* (Thorough):                 1.000000
+  mean μ* (Fast):                     1.000000
+  mean Δ (Thorough − Fast):           +0.000000
+  max single drop (Thorough wins):    +0.0000
+  Thorough strictly better on:           0/122
+  Fast strictly better on:               0/122
+  identical:                           122/122
+  mean runtime (Thorough):            1.7611 s
+  mean runtime (Fast):                0.3012 s
+  mean speedup (Thorough/Fast):       5.85x
+  median speedup:                     5.48x
+
+v2 Suite A (adversarial distributions, 360 instances)
+  paired instances:                   360
+  mean μ* (Thorough):                 0.903913
+  mean μ* (Fast):                     0.903886
+  mean Δ (Thorough − Fast):           +0.000027
+  max single drop (Thorough wins):    +0.0008
+  Thorough strictly better on:          32/360
+  Fast strictly better on:               4/360
+  identical:                           324/360
+  mean runtime (Thorough):            19.2090 s
+  mean runtime (Fast):                2.9606 s
+  mean speedup (Thorough/Fast):       6.49x
+  median speedup:                     9.61x
+
+v2 Suite U (unreachable T_M, 384 instances)
+  paired instances:                   384
+  mean μ* (Thorough):                 0.746881
+  mean μ* (Fast):                     0.741925
+  mean Δ (Thorough − Fast):           +0.004956
+  max single drop (Thorough wins):    +0.3889
+  Thorough strictly better on:          14/384
+  Fast strictly better on:               0/384
+  identical:                           370/384
+  mean runtime (Thorough):            10.4407 s
+  mean runtime (Fast):                0.0723 s
+  mean speedup (Thorough/Fast):       144.38x
+  median speedup:                     149.96x
+
+======================================================================
+SUITE U TRUE-OPTIMUM MATCHING (the headline correctness result)
+======================================================================
+  Total Suite U instances:                       384
+  Thorough matches true optimum on:              384/384 (100.0%)
+  Fast matches true optimum on:                  381/384 (99.2%)
+  Non-trivial Suite U (true_opt > 0):            353
+  Thorough matches on non-trivial:               353/353
+  Fast matches on non-trivial:                   350/353

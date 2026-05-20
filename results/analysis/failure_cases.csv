@@ -1,0 +1,5 @@
+instance_id,seed,n,distribution,spread_ratio,asymmetry,category,best_mu,wbf_repair_count,wbf_repair_time_s,apex_crossings,ls_invocations,generations_run,restarts,total_time_s_wall
+fsspb-uniform-n20-d10-r2-s08,1,20,uniform,0.1,0.5,hard,0.9516129032258064,1240,5.187890569271985,2998,466,40,1,5.229070250003133
+fsspb-uniform-n20-d10-r2-s08,0,20,uniform,0.1,0.5,hard,0.9838709677419356,1199,4.964527302945498,3678,472,40,1,5.015373874979559
+fsspb-uniform-n20-d10-r2-s08,2,20,uniform,0.1,0.5,hard,0.9838709677419356,1182,4.908799981174525,3862,501,40,1,4.956393208994996
+fsspb-hard_ssp-n20-d01-r2-s06,1,20,hard_ssp,0.01,0.5,medium,0.987744942700261,1211,5.729367759311572,3462,464,40,1,5.778453457984142

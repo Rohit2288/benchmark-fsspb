@@ -1,0 +1,76 @@
+======================================================================
+FH-GA INSTRUMENTATION ANALYSIS — SUMMARY
+======================================================================
+
+Total runs analysed: 258
+  Unique instances:  86
+  Seeds per instance: 3
+
+--- Overall instrumentation summary ---
+  WBF-Repair count       mean=   113.3  median=70  range=[2, 1240]
+  WBF-Repair time (s)    mean=  0.5201  median=0.3269  range=[0.0115, 5.7294]
+  WBF / total time       mean=    88.3%  median=92.1%  range=[19.8%, 99.5%]
+
+  Apex crossings         mean=    3982  median=3340  range=[23, 15602]
+  LS invocations         mean=      68  median=60
+  Apex / LS-invocation   mean=    64.4  median=45.8  range=[3.3, 243.8]
+
+  Function evaluations   mean=  507569  median=325454
+  Generations run        mean=     2.5  median=1
+  Total time (s)         mean=  0.5557  median=0.3529
+
+--- WBF-Repair share of time, by problem size n ---
+       n    runs     WBF count     WBF time (s)     WBF share    apex/LS
+      20      51            33           0.1589         99.1%        9.3
+      50      24            70           0.3172         98.2%       25.2
+     100      99            80           0.3751         91.0%       68.7
+     200      84            70           0.3445         86.1%      120.3
+
+--- WBF-Repair share of time, by item distribution ---
+    distribution    runs     WBF count     WBF share    apex/LS
+         bimodal      60            64         90.1%       80.0
+       geometric      57            83         91.6%       14.4
+        hard_ssp      12           694         99.1%       10.5
+      heavy_tail      60            65         90.1%       83.3
+         uniform      69            72         95.9%       55.8
+
+--- WBF-Repair share, by difficulty category ---
+      category    runs    best_mu mean     WBF count     WBF share
+        medium     216        0.999856            68         90.8%
+          hard      33        0.997516            73         98.5%
+     very_hard       9        1.000000            38         98.8%
+
+--- Failure cases (mu < 0.99) ---
+  4 runs failed to reach mu = 0.99
+
+                                         instance_id  seed       mu   WBF   apex
+                        fsspb-uniform-n20-d10-r2-s08     1   0.9516  1240   2998
+                        fsspb-uniform-n20-d10-r2-s08     0   0.9839  1199   3678
+                        fsspb-uniform-n20-d10-r2-s08     2   0.9839  1182   3862
+                       fsspb-hard_ssp-n20-d01-r2-s06     1   0.9877  1211   3462
+
+======================================================================
+READY-TO-PASTE PARAGRAPH FOR PAPER (Section 4.2.5)
+======================================================================
+
+Across the diagnostic subset, WBF-Repair fires a median of
+70 times per FH-GA run (range [2, 1240]) and consumes a median of
+92.1% of total wall-clock time. The high share reflects early-generation behaviour: random Bernoulli seeds in the hybrid
+initialisation routinely fall outside the support, triggering one repair per
+such seed, but by generation 2 the population has converged on feasible
+solutions and WBF-Repair rarely fires again. The 2^{w_max} = 4,096-subset
+enumeration completes in a median of 0.327s per run.
+
+======================================================================
+READY-TO-PASTE PARAGRAPH FOR PAPER (Section 3.2, Eq 8 rewrite)
+======================================================================
+
+We note that flipping bit i can produce an apex-crossing transition, in
+which Sigma and Sigma +- a_i lie on opposite sides of T^M. In the
+diagnostic subset of 258 FH-GA runs we observe a median of
+45.8 apex crossings per local-search invocation (range [3.3, 243.8]) — apex crossings
+are common, not rare. Our implementation evaluates Delta mu directly
+as mu(Sigma +- a_i) - mu(Sigma), where mu is the piecewise-linear
+function defined in Eq (6); this evaluates in O(1) regardless of which
+branch Sigma and Sigma +- a_i fall on, so all crossings are handled
+correctly with no per-flip branching logic.

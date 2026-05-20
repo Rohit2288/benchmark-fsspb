@@ -1,0 +1,44 @@
+======================================================================
+SUITE U — Unreachable Tᴹ (true optimum < 1 by exhaustive enumeration)
+======================================================================
+Total instances: 384
+
+HEADLINE
+  Algorithm          mean μ*     median μ*      min μ*      max μ*     n
+  ----------------------------------------------------------------------
+  Greedy              0.0343        0.0000      0.0000      0.8583   384
+  RandSearch          0.6785        0.8644      0.0000      0.9971   384
+  VanillaGA           0.6660        0.8490      0.0000      0.9971   384
+  α-FPTAS             0.7290        0.8977      0.0000      1.0000   384
+  FH-GA               0.7469        0.9000      0.0000      0.9972   384
+
+FH-GA vs TRUE OPTIMUM  (the headline)
+----------------------------------------------------------------------
+  FH-GA matches true optimum:  384/384 (100.00%)
+  Mean (true - FH-GA):          +0.000000
+  Max gap:                      +0.000000
+  Min gap:                      +0.000000
+  Median gap:                   +0.000000
+  # gaps > 1e-9:                0
+
+BASELINE MATCH-THE-OPTIMUM RATES  (μ* within 1e-6 of true optimum)
+----------------------------------------------------------------------
+  Greedy         matches=  37/384  (9.6%)
+  RandSearch     matches= 320/384  (83.3%)
+  VanillaGA      matches= 329/384  (85.7%)
+  α-FPTAS        matches= 108/384  (28.1%)
+  FH-GA          matches= 384/384  (100.0%)
+
+BY DISTRIBUTION (FH-GA matches true optimum)
+----------------------------------------------------------------------
+  bimodal         k=  96  matches=96/96 (100.0%)  mean true opt=0.6687
+  geometric       k=  96  matches=96/96 (100.0%)  mean true opt=0.7600
+  heavy_tail      k=  96  matches=96/96 (100.0%)  mean true opt=0.7501
+  uniform         k=  96  matches=96/96 (100.0%)  mean true opt=0.8087
+
+BY n (FH-GA matches true optimum)
+----------------------------------------------------------------------
+  n= 15  k=  96  matches=96/96 (100.0%)  mean true opt=0.7852
+  n= 18  k=  96  matches=96/96 (100.0%)  mean true opt=0.7128
+  n= 20  k=  96  matches=96/96 (100.0%)  mean true opt=0.7465
+  n= 22  k=  96  matches=96/96 (100.0%)  mean true opt=0.7430

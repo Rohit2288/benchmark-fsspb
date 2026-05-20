@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "benchmark-fsspb: FH-GA and a discriminating benchmark suite for the Fuzzy Subset Sum Problem"
+message: "If you use this software or benchmark, please cite both this artifact and the associated paper."
+authors:
+  - given-names: "Rohit"
+    family-names: "Sharma"
+    orcid: "https://orcid.org/0009-0001-8118-7959"
+type: software
+license: MIT
+repository-code: "https://github.com/Rohit2288/benchmark-fsspb"
+abstract: >
+  This repository contains FH-GA (a fuzzy-hybrid memetic genetic algorithm
+  for the Fuzzy Subset Sum Problem) in two operating configurations,
+  Benchmark-FSSP-1 (3,118 instances) and Benchmark-FSSP-2 (866 instances
+  across three discriminating sub-suites: tight-spread, adversarial
+  distributions, unreachable T_M with ground-truth optima by exhaustive
+  enumeration), and four reference baselines (Greedy, Random Search,
+  Vanilla GA, alpha-cut FPTAS). All experiment drivers, analyzers, and
+  frozen result CSVs are included.
+keywords:
+  - fuzzy subset sum problem
+  - memetic genetic algorithm
+  - benchmark suite
+  - fuzzy optimization
+  - alpha-cut FPTAS
+  - subset selection
+  - genetic algorithms
+  - fuzzy aggregation
+preferred-citation:
+  type: article
+  authors:
+    - given-names: "Rohit"
+      family-names: "Sharma"
+      orcid: "https://orcid.org/0009-0001-8118-7959"
+  title: "A Fuzzy-Hybrid Genetic Algorithm for the Fuzzy Subset Sum Problem"
+  year: 2026
+  journal: "Genetic Programming and Evolvable Machines"
+  notes: "Manuscript submitted for publication."

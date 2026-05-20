@@ -1,0 +1,17 @@
+======================================================================
+CONFIGURATION-CHOICE DATA (for paper Section 7)
+======================================================================
+
+The 'use Thorough when...' rule is supported by these numbers:
+
+On v1 hard_ssp distribution:
+  n=  20: 100/120 affected (83.3%), Δμ̄=+0.0007, speedup=195.7×
+  n=  50:  59/118 affected (50.0%), Δμ̄=+0.0001, speedup=40.7×
+
+On v1 non-hard_ssp distributions (aggregated):
+  total: 7/2880 affected (0.24%)
+
+On v2 (all sub-suites):
+  Suite T: 0/122 Thorough wins, max drop +0.0000
+  Suite A: 32/360 Thorough wins, max drop +0.0008
+  Suite U: 14/384 Thorough wins, max drop +0.3889
